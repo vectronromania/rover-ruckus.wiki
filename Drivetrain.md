@@ -9,6 +9,7 @@ This type of drivetrain is used during the Autonomous period, giving the user th
 ## Examples
 
 1. Moving using ticks
+
 To tell the drivetrain where to move the robot to, use:
 ```java
 // this tells the robot to move 1000 ticks to the north with 0.5 power
