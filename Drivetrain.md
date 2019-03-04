@@ -1,12 +1,12 @@
-# Package
+## Package
 
 The drivetrain package contains the two main categories of drivetrains(Autonomous and HumanControlled) and the _controller_ packages which defines the basic behaviour of drivetrains and some already-written behaviours.
 
-# AutonomousDrivetrain
+## AutonomousDrivetrain
 
 This type of drivetrain is used during the Autonomous period, giving the user the possibility of moving the robot either using a specific number of ticks or by setting a general speed for the robot.
 
-## Examples
+### Examples
 
 1. Moving using ticks
 
@@ -45,11 +45,11 @@ To move using speed only, use:
 drivetrain.move(Controller.Direction.N, 0.5);
 ```
 
-# HumanControlledDrivetrain
+## HumanControlledDrivetrain
 
 This type of drivetrain is used during the TeleOp period and is controlled using a gamepad.
 
-## Examples
+### Examples
 
 1. Initialization
 ```java
