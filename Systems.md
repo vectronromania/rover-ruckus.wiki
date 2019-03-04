@@ -1,6 +1,6 @@
 The _systems_ package contains different components for easing the process of creating better opmodes. It contains the following packages:
 
-- [ar]() - augmented reality related classes(Vuforia and TensorFlow)
+- [ar](https://github.com/vectronromania/rover-ruckus/wiki/AR-package) - augmented reality related classes(Vuforia and TensorFlow)
 - [autonomous]() - autonomous reusable systems
 - [drivetrain]() - drivetrain specific code
 - [opmode]() - standards for writing an opmode
