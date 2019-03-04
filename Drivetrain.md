@@ -11,7 +11,17 @@ This type of drivetrain is used during the Autonomous period, giving the user th
 1. Moving using ticks
 To tell the drivetrain where to move the robot to, use:
 ```java
-drivetrain.move(Controller.Direction.N, 1000, 0.5); // this tells the robot to move 1000 ticks to the north with 0.5 power
+// this tells the robot to move 1000 ticks to the north with 0.5 power
+drivetrain.move(Controller.Direction.N, 1000, 0.5);
+```
+If you want a bit more control, this move function returns a **Checkable** - an object that can be checked for it's status, value, failure etc. In this case, it tells us whether all the motors have arrived at the desired position. It looks like this:
+```java
+Checkable checkable = drivetrain.move(Controller.Direction.N, 1000, 0.5);
+// we can then check if the drivetrain finishes
+while (!checkable.check()) {
+    // we use the ! operator because the Checkable returned by the drivetrain.move() method
+    // returns false if the drivetrain hasn't finished moving
+}
 ```
 
 2. Moving using speed
