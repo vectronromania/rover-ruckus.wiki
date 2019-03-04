@@ -15,7 +15,7 @@ To tell the drivetrain where to move the robot to, use:
 // this tells the robot to move 1000 ticks to the north with 0.5 power
 drivetrain.move(Controller.Direction.N, 1000, 0.5);
 ```
-If you want a bit more control, this move function returns a **Checkable** - an object that can be checked for it's status, value, failure etc. In this case, it tells us whether all the motors have arrived at the desired position. It looks like this:
+If you want a bit more control, the move method returns a **Checkable** - an object that can be checked for it's status, value, failure etc. In this case, it tells us whether all the motors have arrived at the desired position. It looks like this:
 ```java
 Checkable checkable = drivetrain.move(Controller.Direction.N, 1000, 0.5);
 // we can then check if the drivetrain finishes
