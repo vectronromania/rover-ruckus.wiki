@@ -2,7 +2,7 @@
 
 ## How to use
 
-Any class(or anonuymous class) that has a method `Boolean check()` is considered a **Checkable**, and it's status can be checked by calling `check()`.
+Any class(or anonymous class) that has a method `Boolean check()` is considered a **Checkable**, and it's status can be checked by calling `check()`.
 
 ## CheckableGroup
 
