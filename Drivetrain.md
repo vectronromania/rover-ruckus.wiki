@@ -39,6 +39,11 @@ if (!opModeIsActive()) {
 
 2. Moving using speed
 
+To move using speed only, use:
+```java
+// this moves the drivetrain forward with 0.5 speed
+drivetrain.move(Controller.Direction.N, 0.5;
+```
 
 # HumanControlledDrivetrain
 
