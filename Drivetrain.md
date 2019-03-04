@@ -28,8 +28,10 @@ For more safety, you should check if the opmode is still active, and immediately
 ```java
 Checkable checkable = drivetrain.move(Controller.Direction.N, 1000, 0.5);
 while (!checkable.check() && opModeIsActive()) {
-    idle();
+    idle(); // idle() helps clear out lag during opmode operation
 }
+// immediately return if the opmode is active, skipping any execution that might crash
+// the Robot Controller app
 if (!opModeIsActive()) {
     return;
 }
