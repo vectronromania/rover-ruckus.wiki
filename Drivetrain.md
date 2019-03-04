@@ -24,6 +24,16 @@ while (!checkable.check()) {
     // returns false if the drivetrain hasn't finished moving
 }
 ```
+For more safety, you should check if the opmode is still active, and immediately return if it is not.
+```java
+Checkable checkable = drivetrain.move(Controller.Direction.N, 1000, 0.5);
+while (!checkable.check() && opModeIsActive()) {
+    idle();
+}
+if (!opModeIsActive()) {
+    return;
+}
+```
 
 2. Moving using speed
 
